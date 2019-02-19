@@ -12,7 +12,7 @@
 - [7-modda. · Korrupsiyaga qarshi kurashish boʻyicha faoliyatni amalga oshiruvchi davlat organlari](modda-007.md)
 - [8-modda. · Korrupsiyaga qarshi kurashish boʻyicha idoralararo komissiyalar](modda-008.md)
 - [9-modda. · Oʻzbekiston Respublikasi Bosh prokuraturasining korrupsiyaga qarshi kurashish sohasidagi vakolatlari](modda-009.md)
-- [10-modda. · Oʻzbekiston Respublikasi Milliy xavfsizlik xizmatining korrupsiyaga qarshi kurashish sohasidagi vakolatlari](modda-010.md)
+- [10-modda. · Oʻzbekiston Respublikasi Davlat xavfsizlik xizmatining korrupsiyaga qarshi kurashish sohasidagi vakolatlari](modda-010.md)
 - [11-modda. · Oʻzbekiston Respublikasi Ichki ishlar vazirligining korrupsiyaga qarshi kurashish sohasidagi vakolatlari](modda-011.md)
 - [12-modda. · Oʻzbekiston Respublikasi Adliya vazirligining korrupsiyaga qarshi kurashish sohasidagi vakolatlari](modda-012.md)
 - [13-modda](modda-013.md)

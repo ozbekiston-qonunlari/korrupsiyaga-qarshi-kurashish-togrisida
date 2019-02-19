@@ -4,7 +4,7 @@ Korrupsiyaga qarshi kurashish boʻyicha faoliyatni bevosita amalga oshiruvchi da
 
 Oʻzbekiston Respublikasi Bosh prokuraturasi;
 
-Oʻzbekiston Respublikasi Milliy xavfsizlik xizmati;
+Oʻzbekiston Respublikasi Davlat xavfsizlik xizmati;
 
 Oʻzbekiston Respublikasi Ichki ishlar vazirligi;
 

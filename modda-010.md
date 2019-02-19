@@ -1,6 +1,6 @@
-## 10-modda. · Oʻzbekiston Respublikasi Milliy xavfsizlik xizmatining korrupsiyaga qarshi kurashish sohasidagi vakolatlari
+## 10-modda. · Oʻzbekiston Respublikasi Davlat xavfsizlik xizmatining korrupsiyaga qarshi kurashish sohasidagi vakolatlari
 
-Oʻzbekiston Respublikasi Milliy xavfsizlik xizmati oʻz vakolatlari doirasida:
+Oʻzbekiston Respublikasi Davlat xavfsizlik xizmati oʻz vakolatlari doirasida:
 
 korrupsiyaga qarshi kurashish sohasidagi davlat dasturlarini va boshqa dasturlarni ishlab chiqish hamda amalga oshirishda ishtirok etadi;
 
@@ -16,4 +16,4 @@ korrupsiyaga qarshi kurashish boʻyicha faoliyatni amalga oshiruvchi va unda ish
 
 korrupsiyaga qarshi kurashish sohasida xalqaro hamkorlikni amalga oshiradi.
 
-Oʻzbekiston Respublikasi Milliy xavfsizlik xizmati qonun hujjatlariga muvofiq boshqa vakolatlarni ham amalga oshirishi mumkin.
+Oʻzbekiston Respublikasi Davlat xavfsizlik xizmati qonun hujjatlariga muvofiq boshqa vakolatlarni ham amalga oshirishi mumkin.

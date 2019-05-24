@@ -4,7 +4,7 @@ Oʻzbekiston Respublikasi Ichki ishlar vazirligi oʻz vakolatlari doirasida:
 
 korrupsiyaga qarshi kurashish sohasidagi davlat dasturlarini va boshqa dasturlarni ishlab chiqish hamda amalga oshirishda ishtirok etadi;
 
-korrupsiya bilan bogʻliq jinoyatlar boʻyicha tezkor-qidiruv faoliyatini, surishtiruvni va dastlabki tergovni amalga oshiradi;
+korrupsiya bilan bogʻliq jinoyatlar boʻyicha tezkor-qidiruv faoliyatini, tergovga qadar tekshiruvni, surishtiruvni va dastlabki tergovni amalga oshiradi;
 
 korrupsiyaning holati va korrupsiyaga qarshi kurashish natijalari toʻgʻrisidagi axborotni yigʻadi hamda tahlil qiladi, tegishli davlat organlariga zarur axborotni taqdim etadi;
 

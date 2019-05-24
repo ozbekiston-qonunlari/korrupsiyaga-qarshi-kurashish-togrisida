@@ -4,7 +4,7 @@ Oʻzbekiston Respublikasi Davlat xavfsizlik xizmati oʻz vakolatlari doirasida:
 
 korrupsiyaga qarshi kurashish sohasidagi davlat dasturlarini va boshqa dasturlarni ishlab chiqish hamda amalga oshirishda ishtirok etadi;
 
-korrupsiya bilan bogʻliq jinoyatlar boʻyicha tezkor-qidiruv faoliyatini, surishtiruvni va dastlabki tergovni amalga oshiradi;
+korrupsiya bilan bogʻliq jinoyatlar boʻyicha tezkor-qidiruv faoliyatini, tergovga qadar tekshiruvni va dastlabki tergovni amalga oshiradi;
 
 korrupsiyaning holati va korrupsiyaga qarshi kurashish natijalari toʻgʻrisidagi axborotni yigʻadi hamda tahlil qiladi, milliy xavfsizlik uchun tahdidlarni baholashni amalga oshiradi, tegishli davlat organlariga zarur axborotni taqdim etadi;
 

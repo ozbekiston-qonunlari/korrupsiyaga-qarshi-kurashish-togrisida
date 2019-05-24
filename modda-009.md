@@ -6,7 +6,7 @@ korrupsiyaga qarshi kurashish sohasidagi davlat dasturlarini va boshqa dasturlar
 
 korrupsiyaga qarshi kurashish toʻgʻrisidagi qonun hujjatlarining aniq va bir xilda ijro etilishi ustidan nazoratni amalga oshiradi;
 
-korrupsiyaga qarshi kurashish sohasidagi tezkor-qidiruv faoliyatini, surishtiruvni, dastlabki tergovni, shuningdek huquqbuzarliklar profilaktikasini amalga oshiruvchi organlar faoliyatini muvofiqlashtiradi;
+korrupsiyaga qarshi kurashish sohasidagi tezkor-qidiruv faoliyatini, tergovga qadar tekshiruvni, surishtiruvni, dastlabki tergovni, shuningdek huquqbuzarliklar profilaktikasini amalga oshiruvchi organlar faoliyatini muvofiqlashtiradi;
 
 korrupsiya bilan bogʻliq jinoyatlar boʻyicha dastlabki tergovni amalga oshiradi;
 

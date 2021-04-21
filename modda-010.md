@@ -16,4 +16,4 @@ korrupsiyaga qarshi kurashish boʻyicha faoliyatni amalga oshiruvchi va unda ish
 
 korrupsiyaga qarshi kurashish sohasida xalqaro hamkorlikni amalga oshiradi.
 
-Oʻzbekiston Respublikasi Davlat xavfsizlik xizmati qonun hujjatlariga muvofiq boshqa vakolatlarni ham amalga oshirishi mumkin.
+Oʻzbekiston Respublikasi Davlat xavfsizlik xizmati qonunchilikka muvofiq boshqa vakolatlarni ham amalga oshirishi mumkin.

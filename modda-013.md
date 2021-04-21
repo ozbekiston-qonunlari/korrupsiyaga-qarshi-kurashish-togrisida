@@ -16,4 +16,4 @@ korrupsiyaga qarshi kurashish boʻyicha faoliyatni amalga oshiruvchi va unda ish
 
 korrupsiyaga qarshi kurashish sohasida xalqaro hamkorlikni amalga oshiradi.
 
-Oʻzbekiston Respublikasi Bosh prokuraturasi huzuridagi Iqtisodiy jinoyatlarga qarshi kurashish departamenti qonun hujjatlariga muvofiq boshqa vakolatlarni ham amalga oshirishi mumkin.
+Oʻzbekiston Respublikasi Bosh prokuraturasi huzuridagi Iqtisodiy jinoyatlarga qarshi kurashish departamenti qonunchilikka muvofiq boshqa vakolatlarni ham amalga oshirishi mumkin.

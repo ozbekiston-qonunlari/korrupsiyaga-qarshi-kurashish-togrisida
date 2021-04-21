@@ -10,4 +10,4 @@ normativ-huquqiy hujjatlarni qoʻllash jarayonida korrupsiya xususiyatiga ega xa
 
 korrupsiyaga sabab boʻlgan, aniqlangan omillarni bartaraf etishga qaratilgan tavsiyalarni ishlab chiqishga va choralar koʻrishga yoʻnaltirilgan jarayondan iborat boʻladi.
 
-Normativ-huquqiy hujjatlarning va ular loyihalarining korrupsiyaga qarshi ekspertizasi qonun hujjatlarida belgilangan tartibda davlat organlari va boshqa tashkilotlar tomonidan faoliyatning tegishli yoʻnalishlari boʻyicha oʻtkaziladi.
+Normativ-huquqiy hujjatlarning va ular loyihalarining korrupsiyaga qarshi ekspertizasi qonunchilikda belgilangan tartibda davlat organlari va boshqa tashkilotlar tomonidan faoliyatning tegishli yoʻnalishlari boʻyicha oʻtkaziladi.

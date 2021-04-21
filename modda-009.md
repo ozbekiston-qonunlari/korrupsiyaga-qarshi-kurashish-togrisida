@@ -4,7 +4,7 @@ Oʻzbekiston Respublikasi Bosh prokuraturasi oʻz vakolatlari doirasida:
 
 korrupsiyaga qarshi kurashish sohasidagi davlat dasturlarini va boshqa dasturlarni ishlab chiqish hamda amalga oshirishda ishtirok etadi;
 
-korrupsiyaga qarshi kurashish toʻgʻrisidagi qonun hujjatlarining aniq va bir xilda ijro etilishi ustidan nazoratni amalga oshiradi;
+korrupsiyaga qarshi kurashish toʻgʻrisidagi qonunchilikning aniq va bir xilda ijro etilishi ustidan nazoratni amalga oshiradi;
 
 korrupsiyaga qarshi kurashish sohasidagi tezkor-qidiruv faoliyatini, tergovga qadar tekshiruvni, surishtiruvni, dastlabki tergovni, shuningdek huquqbuzarliklar profilaktikasini amalga oshiruvchi organlar faoliyatini muvofiqlashtiradi;
 
@@ -24,4 +24,4 @@ korrupsiyaga qarshi kurashish boʻyicha faoliyatni amalga oshiruvchi va unda ish
 
 korrupsiyaga qarshi kurashish sohasida xalqaro hamkorlikni amalga oshiradi.
 
-Oʻzbekiston Respublikasi Bosh prokuraturasi qonun hujjatlariga muvofiq boshqa vakolatlarni ham amalga oshirishi mumkin.
+Oʻzbekiston Respublikasi Bosh prokuraturasi qonunchilikka muvofiq boshqa vakolatlarni ham amalga oshirishi mumkin.

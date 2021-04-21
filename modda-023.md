@@ -10,4 +10,4 @@ ichki nazoratning samarali tizimini, shuningdek davlat xaridlarini oʻtkazish na
 
 davlat elektron savdolarining samarali ishlashini taʼminlash.
 
-Qonun hujjatlarida davlat xaridlarini amalga oshirish sohasida korrupsiyaning oldini olishga doir boshqa chora-tadbirlar ham nazarda tutilishi mumkin.
+Qonunchilikda davlat xaridlarini amalga oshirish sohasida korrupsiyaning oldini olishga doir boshqa chora-tadbirlar ham nazarda tutilishi mumkin.

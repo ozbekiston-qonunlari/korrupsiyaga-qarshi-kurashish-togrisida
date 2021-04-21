@@ -16,7 +16,7 @@ davlat organlari xodimlari manfaatlarining toʻqnashuvini hal qilishning tashkil
 
 davlat organlari xodimlarining huquqiy maqomini belgilash, xizmatni oʻtashning shaffof tartibini oʻrnatish, shaxsiy va kasbiy sifatlar, ochiqlik, begʻarazlik, adolatlilik va xolislik prinsiplari asosida tanlov boʻyicha saralash hamda xizmatda koʻtarilish tizimini joriy etish;
 
-davlat organlari tomonidan jismoniy va yuridik shaxslarning murojaatlari toʻgʻrisidagi qonun hujjatlari talablariga rioya etilishi, murojaatlarning toʻliq, xolisona va oʻz vaqtida koʻrib chiqilishi, ular tomonidan jismoniy va yuridik shaxslarning buzilgan huquqlari, erkinliklarini tiklash hamda qonuniy manfaatlarini himoya qilish boʻyicha oʻz vakolatlari doirasida choralar koʻrilishi ustidan nazoratni taʼminlash;
+davlat organlari tomonidan jismoniy va yuridik shaxslarning murojaatlari toʻgʻrisidagi qonunchilik talablariga rioya etilishi, murojaatlarning toʻliq, xolisona va oʻz vaqtida koʻrib chiqilishi, ular tomonidan jismoniy va yuridik shaxslarning buzilgan huquqlari, erkinliklarini tiklash hamda qonuniy manfaatlarini himoya qilish boʻyicha oʻz vakolatlari doirasida choralar koʻrilishi ustidan nazoratni taʼminlash;
 
 davlat organlari faoliyatida korrupsiyaning oldini olishga doir tadbirlarning amalga oshirilishi yuzasidan ushbu organlar tomonidan koʻrilayotgan chora-tadbirlar samaradorligini baholagan holda muntazam ravishda monitoring oʻtkazish;
 
@@ -24,6 +24,6 @@ normativ-huquqiy hujjatlarning va ular loyihalarining korrupsiyaga qarshi eksper
 
 davlat organlarining mansabdor shaxslari va boshqa xodimlarining samarali ijtimoiy himoya qilinishini, moddiy taʼminot olishini va ragʻbatlantirilishini taʼminlash.
 
-Qonun hujjatlarida davlat boshqaruvi sohasida korrupsiyaning oldini olishga doir boshqa chora-tadbirlar ham nazarda tutilishi mumkin.
+Qonunchilikda davlat boshqaruvi sohasida korrupsiyaning oldini olishga doir boshqa chora-tadbirlar ham nazarda tutilishi mumkin.
 
-Davlat organlarining va oʻzga tashkilotlarning mansabdor shaxslari hamda boshqa xodimlari qonun hujjatlariga rioya etishi, oʻz mansab yoki xizmat majburiyatlarini begʻarazlik bilan, xolisona, vijdonan, odob-axloq qoidalariga rioya etgan holda bajarishi hamda korrupsiyaga oid biror-bir huquqbuzarlikni sodir etishdan yoki bunday huquqbuzarliklarni sodir etish uchun shart-sharoitlar yaratadigan boshqa har qanday harakatlardan oʻzini tiyishi shart.
+Davlat organlarining va oʻzga tashkilotlarning mansabdor shaxslari hamda boshqa xodimlari qonunchilikka rioya etishi, oʻz mansab yoki xizmat majburiyatlarini begʻarazlik bilan, xolisona, vijdonan, odob-axloq qoidalariga rioya etgan holda bajarishi hamda korrupsiyaga oid biror-bir huquqbuzarlikni sodir etishdan yoki bunday huquqbuzarliklarni sodir etish uchun shart-sharoitlar yaratadigan boshqa har qanday harakatlardan oʻzini tiyishi shart.

@@ -1,4 +1,4 @@
-## 33-modda. · Qonun hujjatlarini ushbu Qonunga muvofiqlashtirish
+## 33-modda. · Qonunchilikni ushbu Qonunga muvofiqlashtirish
 
 Oʻzbekiston Respublikasi Vazirlar Mahkamasi:
 

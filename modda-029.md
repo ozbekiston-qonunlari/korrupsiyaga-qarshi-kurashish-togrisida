@@ -2,4 +2,4 @@
 
 Korrupsiyaga oid huquqbuzarliklar natijasida qabul qilingan qarorlar manfaatdor shaxsning arizasiga koʻra vakolatli davlat organi, boshqa tashkilot yoki mansabdor shaxs tomonidan bekor qilinishi yoxud oʻzgartirilishi yoki sud tartibida haqiqiy emas deb topilishi mumkin.
 
-Korrupsiyaga oid huquqbuzarliklar sodir etilganligi natijasida qabul qilingan qaror bekor qilingan, oʻzgartirilgan yoki haqiqiy emas deb topilgan taqdirda, uning qabul qilinishi natijasida jismoniy va yuridik shaxslarga yetkazilgan zararning oʻrni qonun hujjatlarida belgilangan tartibda qoplanishi lozim.
+Korrupsiyaga oid huquqbuzarliklar sodir etilganligi natijasida qabul qilingan qaror bekor qilingan, oʻzgartirilgan yoki haqiqiy emas deb topilgan taqdirda, uning qabul qilinishi natijasida jismoniy va yuridik shaxslarga yetkazilgan zararning oʻrni qonunchilikda belgilangan tartibda qoplanishi lozim.

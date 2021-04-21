@@ -10,4 +10,4 @@ soddalashtirilgan maʼmuriy tartib-taomillarni joriy etish;
 
 davlat organlarining qarorlari ustidan shikoyat qilishning va yetkazilgan zarar oʻrnini qoplashning samarali mexanizmlarini belgilash.
 
-Qonun hujjatlarida maʼmuriy tartib-taomillar sohasida korrupsiyaning oldini olishga doir boshqa chora-tadbirlar ham nazarda tutilishi mumkin.
+Qonunchilikda maʼmuriy tartib-taomillar sohasida korrupsiyaning oldini olishga doir boshqa chora-tadbirlar ham nazarda tutilishi mumkin.

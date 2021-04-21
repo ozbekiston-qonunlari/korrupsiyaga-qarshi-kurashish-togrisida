@@ -1,6 +1,6 @@
 ## 27-modda. · Korrupsiyaga oid huquqbuzarliklar uchun javobgarlik
 
-Korrupsiyaga oid huquqbuzarliklar sodir etganlik qonun hujjatlariga muvofiq javobgarlikka sabab boʻladi.
+Korrupsiyaga oid huquqbuzarliklar sodir etganlik qonunchilikka muvofiq javobgarlikka sabab boʻladi.
 
 Korrupsiyaga oid huquqbuzarlik sodir etgan shaxslar sudning qaroriga koʻra muayyan huquqlardan, shu jumladan muayyan lavozimlarni egallash huquqidan qonunga muvofiq mahrum etilishi mumkin.
 

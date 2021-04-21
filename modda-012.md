@@ -18,4 +18,4 @@ korrupsiyaga qarshi kurashish boʻyicha faoliyatni amalga oshiruvchi va unda ish
 
 korrupsiyaga qarshi kurashish sohasida xalqaro hamkorlikni amalga oshiradi.
 
-Oʻzbekiston Respublikasi Adliya vazirligi qonun hujjatlariga muvofiq boshqa vakolatlarni ham amalga oshirishi mumkin.
+Oʻzbekiston Respublikasi Adliya vazirligi qonunchilikka muvofiq boshqa vakolatlarni ham amalga oshirishi mumkin.

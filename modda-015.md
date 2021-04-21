@@ -6,8 +6,8 @@ korrupsiyaga qarshi kurashish sohasidagi davlat dasturlarini va boshqa dasturlar
 
 korrupsiyaga qarshi kurashish sohasidagi davlat siyosatini amalga oshirishga, shu jumladan aholining huquqiy ongi va huquqiy madaniyatini yuksaltirishga, jamiyatda korrupsiyaga nisbatan murosasiz munosabatni shakllantirishga qaratilgan tadbirlarni yoritadi;
 
-korrupsiyaga qarshi kurashish toʻgʻrisidagi qonun hujjatlarining ijro etilishi ustidan jamoatchilik nazoratini amalga oshiradi;
+korrupsiyaga qarshi kurashish toʻgʻrisidagi qonunchilikning ijro etilishi ustidan jamoatchilik nazoratini amalga oshiradi;
 
 korrupsiyaga qarshi kurashish sohasida davlat organlari va boshqa tashkilotlar bilan hamkorlik qiladi.
 
-Ommaviy axborot vositalari qonun hujjatlariga muvofiq boshqa tadbirlarda ham ishtirok etishi mumkin.
+Ommaviy axborot vositalari qonunchilikka muvofiq boshqa tadbirlarda ham ishtirok etishi mumkin.

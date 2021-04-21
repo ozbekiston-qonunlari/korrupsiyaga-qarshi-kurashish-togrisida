@@ -6,4 +6,4 @@ Manfaatlar toʻqnashuvi yuzaga kelgan taqdirda, davlat organlarining xodimlari o
 
 Davlat organlarining maxsus boʻlinmalari yoki odob komissiyalari manfaatlar toʻqnashuvini hal etish qoidalariga rioya etilishi yuzasidan monitoringni amalga oshiradi.
 
-Davlat organlarining manfaatlar toʻqnashuvining oldini olish yoki uni bartaraf etish talablari buzilishiga yoʻl qoʻygan xodimlari, shuningdek ularning rahbarlari qonun hujjatlariga muvofiq javobgar boʻladi.
+Davlat organlarining manfaatlar toʻqnashuvining oldini olish yoki uni bartaraf etish talablari buzilishiga yoʻl qoʻygan xodimlari, shuningdek ularning rahbarlari qonunchilikka muvofiq javobgar boʻladi.

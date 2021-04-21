@@ -16,4 +16,4 @@ taʼlim, sogʻliqni saqlash, ijtimoiy taʼminot, kommunal xizmat koʻrsatish soh
 
 nodavlat tashkilotlarda korrupsiyaga qarshi kurashishning samarali mexanizmlarini joriy etish.
 
-Qonun hujjatlarida ijtimoiy-iqtisodiy rivojlanish va tadbirkorlik sohasida korrupsiyaning oldini olishga doir boshqa chora-tadbirlar ham nazarda tutilishi mumkin.
+Qonunchilikda ijtimoiy-iqtisodiy rivojlanish va tadbirkorlik sohasida korrupsiyaning oldini olishga doir boshqa chora-tadbirlar ham nazarda tutilishi mumkin.

@@ -14,4 +14,4 @@ korrupsiyaga qarshi kurashish sohasida davlat organlari va boshqa tashkilotlar b
 
 Fuqarolarning oʻzini oʻzi boshqarish organlari, nodavlat notijorat tashkilotlari va fuqarolar qonunchilikka muvofiq boshqa tadbirlarda ham ishtirok etishi mumkin.
 
-Nodavlat notijorat tashkilotlari ushbu moddada nazarda tutilgan tadbirlarni amalga oshirish maqsadida Idoralararo komissiya va hududiy idoralararo komissiyalar faoliyatida, shuningdek davlat organlari huzuridagi ishchi guruhlar, komissiyalar va jamoat-maslahat organlari faoliyatida qonunchilikda belgilangan tartibda ishtirok etadi.
+Nodavlat notijorat tashkilotlari ushbu moddada nazarda tutilgan tadbirlarni amalga oshirish maqsadida Milliy kengash va hududiy kengashlar faoliyatida, shuningdek davlat organlari huzuridagi ishchi guruhlar, komissiyalar va jamoat-maslahat organlari faoliyatida qonunchilikda belgilangan tartibda ishtirok etadi.

@@ -1,10 +1,10 @@
-## 8-modda. · Korrupsiyaga qarshi kurashish boʻyicha idoralararo komissiyalar
+## 8-modda. · Oʻzbekiston Respublikasining Korrupsiyaga qarshi kurashish boʻyicha milliy kengashi va uning hududiy kengashlari
 
-Korrupsiyaga qarshi kurashish boʻyicha faoliyatni amalga oshiruvchi va unda ishtirok etuvchi organlar hamda tashkilotlarning faoliyatini muvofiqlashtirish uchun Korrupsiyaga qarshi kurashish boʻyicha respublika idoralararo komissiyasi (bundan buyon matnda Idoralararo komissiya deb yuritiladi) tashkil etiladi. Idoralararo komissiyani shakllantirish va uning faoliyati tartibi Oʻzbekiston Respublikasi Prezidenti tomonidan belgilanadi.
+Korrupsiyaga qarshi kurashish boʻyicha faoliyatni amalga oshiruvchi va unda ishtirok etuvchi organlar hamda tashkilotlarning faoliyatini muvofiqlashtirish uchun Oʻzbekiston Respublikasining korrupsiyaga qarshi kurashish boʻyicha milliy kengashi (bundan buyon matnda Milliy kengash deb yuritiladi) tashkil etiladi.
 
-Qoraqalpogʻiston Respublikasida, viloyatlarda va Toshkent shahrida korrupsiyaga qarshi kurashish boʻyicha hududiy idoralararo komissiyalar (bundan buyon matnda hududiy idoralararo komissiyalar deb yuritiladi) qonunchilikda belgilangan tartibda tashkil etiladi.
+Qoraqalpogʻiston Respublikasida, viloyatlarda va Toshkent shahrida korrupsiyaga qarshi kurashish boʻyicha hududiy kengashlar (bundan buyon matnda hududiy kengashlar deb yuritiladi) qonunchilikda belgilangan tartibda tashkil etiladi.
 
-Idoralararo komissiyaning asosiy vazifalari quyidagilardan iborat:
+Milliy kengashning asosiy vazifalari quyidagilardan iborat:
 
 korrupsiyaga qarshi kurashish sohasidagi davlat dasturlarining va boshqa dasturlarning ishlab chiqilishi hamda amalga oshirilishini tashkil etish;
 
@@ -20,4 +20,6 @@ korrupsiyaga qarshi kurashish boʻyicha chora-tadbirlar amalga oshirilishi yuzas
 
 korrupsiyaga qarshi kurashish toʻgʻrisidagi qonunchilikni takomillashtirish va ushbu sohadagi ishlarni yaxshilash yuzasidan takliflar tayyorlash;
 
-hududiy idoralararo komissiyalar faoliyatini muvofiqlashtirish.
+hududiy kengashlar faoliyatini muvofiqlashtirish.
+
+Oʻzbekiston Respublikasi Korrupsiyaga qarshi kurashish agentligi Milliy kengashning ishchi organidir.

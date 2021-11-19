@@ -2,6 +2,8 @@
 
 Korrupsiyaga qarshi kurashish boʻyicha faoliyatni bevosita amalga oshiruvchi davlat organlari quyidagilardan iborat:
 
+Oʻzbekiston Respublikasi Korrupsiyaga qarshi kurashish agentligi;
+
 Oʻzbekiston Respublikasi Bosh prokuraturasi;
 
 Oʻzbekiston Respublikasi Davlat xavfsizlik xizmati;

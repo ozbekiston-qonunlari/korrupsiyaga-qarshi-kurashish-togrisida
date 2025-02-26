@@ -4,7 +4,7 @@ Oʻzbekiston Respublikasi Bosh prokuraturasi huzuridagi Iqtisodiy jinoyatlarga q
 
 korrupsiyaga qarshi kurashish sohasidagi davlat dasturlarini va boshqa dasturlarni ishlab chiqish hamda amalga oshirishda ishtirok etadi;
 
-jinoiy faoliyatdan olingan daromadlarni legallashtirish bilan bogʻliq jinoyatlar, iqtisodiy va korrupsiya bilan bogʻliq boshqa jinoyatlar boʻyicha tezkor-qidiruv faoliyatini, tergovga qadar tekshiruvni va surishtiruvni amalga oshiradi;
+jinoiy faoliyatdan olingan daromadlarni legallashtirish bilan bogʻliq jinoyatlar, iqtisodiy va korrupsiya bilan bogʻliq boshqa jinoyatlar boʻyicha tezkor-qidiruv faoliyatini, tergovga qadar tekshiruvni, surishtiruvni va dastlabki tergovni amalga oshiradi;
 
 jinoiy faoliyatdan olingan daromadlarni legallashtirishning ehtimol tutilgan yoʻllari va mexanizmlarini aniqlash uchun pul mablagʻlari yoki boshqa mol-mulk bilan bogʻliq operatsiyalarning monitoringini tashkil etadi hamda oʻtkazadi;
 

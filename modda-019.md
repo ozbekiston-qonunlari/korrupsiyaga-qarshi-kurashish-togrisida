@@ -22,6 +22,10 @@ davlat organlari faoliyatida korrupsiyaning oldini olishga doir tadbirlarning am
 
 normativ-huquqiy hujjatlarning va ular loyihalarining korrupsiyaga qarshi ekspertizasini tashkil etish;
 
+davlat organlarida xodimlarning korrupsiyaga qarshi barqarorlik darajasini diagnostikadan oʻtkazish;
+
+davlat organlari va tashkilotlari tomonidan oʻzining korrupsiyaga oid xavf-xatar darajasi yuqori boʻlgan vazifalari va funksiyalarini aniqlash, korrupsiyaga oid xavf-xatar yuqori boʻlgan lavozimlar roʻyxatini shakllantirish hamda korrupsiyaga oid xavf-xatarni bartaraf etish choralarini koʻrish;
+
 davlat organlarining mansabdor shaxslari va boshqa xodimlarining samarali ijtimoiy himoya qilinishini, moddiy taʼminot olishini va ragʻbatlantirilishini taʼminlash.
 
 Qonunchilikda davlat boshqaruvi sohasida korrupsiyaning oldini olishga doir boshqa chora-tadbirlar ham nazarda tutilishi mumkin.

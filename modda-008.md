@@ -1,14 +1,16 @@
-## 8-modda. · Oʻzbekiston Respublikasining Korrupsiyaga qarshi kurashish boʻyicha milliy kengashi va uning hududiy kengashlari
+## 8-modda. · Oʻzbekiston Respublikasining Korrupsiyaga qarshi kurashish boʻyicha milliy kengashi
 
-Korrupsiyaga qarshi kurashish boʻyicha faoliyatni amalga oshiruvchi va unda ishtirok etuvchi organlar hamda tashkilotlarning faoliyatini muvofiqlashtirish uchun Oʻzbekiston Respublikasining korrupsiyaga qarshi kurashish boʻyicha milliy kengashi (bundan buyon matnda Milliy kengash deb yuritiladi) tashkil etiladi.
+Korrupsiyaga qarshi kurashish boʻyicha faoliyatni amalga oshiruvchi va unda ishtirok etuvchi organlar hamda tashkilotlarning faoliyatini huquqiy-uslubiy jihatdan muvofiqlashtirish uchun Oʻzbekiston Respublikasining korrupsiyaga qarshi kurashish boʻyicha milliy kengashi (bundan buyon matnda Milliy kengash deb yuritiladi) tashkil etiladi.
 
-Qoraqalpogʻiston Respublikasida, viloyatlarda va Toshkent shahrida korrupsiyaga qarshi kurashish boʻyicha hududiy kengashlar (bundan buyon matnda hududiy kengashlar deb yuritiladi) qonunchilikda belgilangan tartibda tashkil etiladi.
+Milliy kengash tarkibi Oʻzbekiston Respublikasi Prezidenti tomonidan tasdiqlanadi va Milliy kengash raisidan, raisi oʻrinbosaridan hamda aʼzolaridan tashkil topadi.
+
+Oʻzbekiston Respublikasi Oliy Majlisi Senatining raisi Milliy kengash raisi, Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi Spikerining oʻrinbosari Milliy kengash raisining oʻrinbosari hisoblanadi.
 
 Milliy kengashning asosiy vazifalari quyidagilardan iborat:
 
 korrupsiyaga qarshi kurashish sohasidagi davlat dasturlarining va boshqa dasturlarning ishlab chiqilishi hamda amalga oshirilishini tashkil etish;
 
-korrupsiyaga qarshi kurashish boʻyicha faoliyatni amalga oshiruvchi va unda ishtirok etuvchi organlar hamda tashkilotlarning faoliyatini muvofiqlashtirish va hamkorligini taʼminlash;
+korrupsiyaga qarshi kurashish boʻyicha faoliyatni amalga oshiruvchi va unda ishtirok etuvchi organlar hamda tashkilotlarning faoliyatini huquqiy-uslubiy jihatdan muvofiqlashtirish va hamkorligini taʼminlash;
 
 aholining huquqiy ongi va huquqiy madaniyatini yuksaltirishga, jamiyatda korrupsiyaga nisbatan murosasiz munosabatni shakllantirishga doir chora-tadbirlarning ishlab chiqilishi hamda amalga oshirilishini tashkil etish;
 
@@ -23,3 +25,9 @@ korrupsiyaga qarshi kurashish toʻgʻrisidagi qonunchilikni takomillashtirish va
 hududiy kengashlar faoliyatini muvofiqlashtirish.
 
 Oʻzbekiston Respublikasi Korrupsiyaga qarshi kurashish agentligi Milliy kengashning ishchi organidir.
+
+Kengash faoliyatining asosiy tashkiliy shakli Kengash majlisidir. Kengash oʻz vakolatlari jumlasiga kiradigan masalalarni, qoida tariqasida, har chorakda oʻz majlisida koʻrib boradi.
+
+Kengash majlisi aʼzolarining yarmidan koʻpi ishtirok etgan taqdirda, vakolatli hisoblanadi.
+
+Kengash majlislarida qabul qilinadigan qarorlarning bajarilishi davlat organlari va tashkilotlari uchun majburiydir.

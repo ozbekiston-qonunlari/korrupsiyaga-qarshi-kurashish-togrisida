@@ -1,8 +1,10 @@
-## 7-modda. · Korrupsiyaga qarshi kurashish boʻyicha faoliyatni amalga oshiruvchi davlat organlari
+## 7-modda. · Korrupsiyaga qarshi kurashish boʻyicha faoliyatni amalga oshiruvchi davlat organlari va tuzilmalari
 
-Korrupsiyaga qarshi kurashish boʻyicha faoliyatni bevosita amalga oshiruvchi davlat organlari quyidagilardan iborat:
+Korrupsiyaga qarshi kurashish boʻyicha faoliyatni bevosita amalga oshiruvchi davlat organlari va tuzilmalari quyidagilardan iborat:
 
 Oʻzbekiston Respublikasi Korrupsiyaga qarshi kurashish agentligi;
+
+davlat organlari va tashkilotlarining, davlat ishtirokidagi korxonalarning komplayens va korrupsiyaga qarshi ichki nazorat tuzilmalari (bundan buyon matnda davlat organlari va tashkilotlarining komplayens va korrupsiyaga qarshi ichki nazorat tuzilmalari deb yuritiladi);
 
 Oʻzbekiston Respublikasi Bosh prokuraturasi;
 

@@ -39,6 +39,7 @@
 - [26-modda](modda-026.md)
 - [27-modda. · Korrupsiyaga oid huquqbuzarliklar uchun javobgarlik](modda-027.md)
 - [27¹-modda. Korrupsiyaga oid jinoyatlarni sodir etishda aybdor deb topilgan shaxslarning elektron reyestri](modda-027¹.md)
+- [27²-modda](modda-027².md)
 - [28-modda](modda-028.md)
 - [28¹-modda](modda-028¹.md)
 - [29-modda. · Korrupsiyaga oid huquqbuzarliklar natijasida qabul qilingan qarorlarni bekor qilish yoki oʻzgartirish](modda-029.md)
